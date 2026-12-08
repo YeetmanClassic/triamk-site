@@ -23,7 +23,7 @@
 <h2>Data we use</h2>
 <p><strong>Rider app</strong></p>
 <ul>
-<li><strong>Location.</strong> When you use "Where am I", the app reads your location from your phone to show your address and nearby landmarks. Your coordinates are sent to Google (Places API) to find the landmarks. We do not store them.</li>
+<li><strong>Location.</strong> When you use "Where am I", the app reads your location from your phone to show your address and nearby landmarks. Your coordinates are sent through our server (Supabase) to Google (Places API) to find the landmarks. We do not store them.</li>
 <li><strong>Calls, favorites and the order of the company list.</strong> These stay on your phone only. We never receive them. Your phone makes the call, not us.</li>
 </ul>
 <p><strong>When the live ride features are turned on</strong></p>
@@ -31,7 +31,8 @@
 <li>An anonymous account ID. No name and no phone number.</li>
 <li>Your location while the app is open, to show drivers nearby.</li>
 <li>Ride requests: pickup point, destination, time and status. The driver you choose sees the request. If you ask all drivers nearby, the drivers nearby see it. Other drivers cannot see a request sent to one chosen driver.</li>
-<li>The destination text you type is sent to Google (Places and Routes) to give you suggestions and a route.</li>
+<li>The destination text you type is sent through our server (Supabase) to Google (Places and Routes) to give you suggestions and a route. We do not store it.</li>
+<li>To prevent abuse, our server keeps your IP address for up to 2 days to limit the number of requests.</li>
 </ul>
 <p><strong>Driver app</strong></p>
 <ul>
@@ -81,7 +82,7 @@
 <h2>Кои податоци ги користиме</h2>
 <p><strong>Апликација за патници</strong></p>
 <ul>
-<li><strong>Локација.</strong> Кога ја користите функцијата „Каде сум“, апликацијата ја чита вашата локација од телефонот за да ја прикаже вашата адреса и блиски знаци. Координатите се праќаат до Google (Places API) за да се најдат блиските места. Ние не ги чуваме.</li>
+<li><strong>Локација.</strong> Кога ја користите функцијата „Каде сум“, апликацијата ја чита вашата локација од телефонот за да ја прикаже вашата адреса и блиски знаци. Координатите се праќаат преку нашиот сервер (Supabase) до Google (Places API) за да се најдат блиските места. Ние не ги чуваме.</li>
 <li><strong>Повици, омилени и редослед на листата.</strong> Се чуваат само на вашиот телефон. Никогаш не ги добиваме. Повикот го остварува вашиот телефон, не ние.</li>
 </ul>
 <p><strong>Кога ќе се вклучат функциите за превоз во живо</strong></p>
@@ -89,7 +90,8 @@
 <li>Анонимна ознака на сметка. Без име и без телефонски број.</li>
 <li>Вашата локација додека апликацијата е отворена, за да се прикажат возачи во близина.</li>
 <li>Барања за превоз: место на подигнување, дестинација, време и статус. Барањето го гледа возачот што ќе го изберете. Ако барате од сите возачи во близина, го гледаат возачите во близина. Другите возачи не можат да видат барање испратено до еден избран возач.</li>
-<li>Текстот на дестинацијата што го пишувате се праќа до Google (Places и Routes) за да добиете предлози и рута.</li>
+<li>Текстот на дестинацијата што го пишувате се праќа преку нашиот сервер (Supabase) до Google (Places и Routes) за да добиете предлози и рута. Ние не го чуваме.</li>
+<li>За да спречиме злоупотреба, нашиот сервер ја чува вашата IP адреса до 2 дена за да го ограничи бројот на барања.</li>
 </ul>
 <p><strong>Апликација за возачи</strong></p>
 <ul>
